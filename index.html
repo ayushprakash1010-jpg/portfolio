@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#5cc0f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12245c" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-32 -32 64 64'%3E%3Cpath d='M0-30 28 0 0 30-28 0Z' fill='%23e8452c'/%3E%3Cpath d='M0-30 28 0 0 30Z' fill='%23b93220'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-32 -32 64 64'%3E%3Cpath d='M0-30 28 0 0 30-28 0Z' fill='%23d43a22'/%3E%3Cpath d='M0-30 28 0 0 30Z' fill='%23b93220'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;600;700;800&display=swap">
@@ -17,7 +17,7 @@
   --cloud:light-dark(#fff,#2a4592);--star:light-dark(transparent,#dfe9ff);--moon:light-dark(#fff6d2,#f4f1de);
   --ink:light-dark(#0f2438,#f1f5ff);--soft:light-dark(#44586b,#b9c6e6);--bg:light-dark(#fff,#0b1636);
   --card:light-dark(#fff,#101f4b);--line:light-dark(#d3dee6,#2c3f78);--earth:light-dark(#0f2438,#060c20);
-  --red:#e8452c;--yel:#ffc531;--blue:#1b4fb8;--deep:#0f2438;--leaf:light-dark(#2fa56b,#1e7a52);--leaf2:light-dark(#23895a,#176143)}
+  --red:#d43a22;--yel:#ffc531;--blue:#1b4fb8;--deep:#0f2438;--leaf:light-dark(#2fa56b,#1e7a52);--leaf2:light-dark(#23895a,#176143)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
@@ -95,7 +95,7 @@ nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
 .open .veil::after{transform:scaleX(0)}.veil.b::after{transition-delay:.12s}.veil.c::after{transition-delay:.24s}
 #cv .hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .reward{display:grid;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
-input[type=range]{-webkit-appearance:none;appearance:none;background:none;width:100%;height:44px;margin:0;cursor:pointer;--tr:light-dark(#c3d0de,#3c5178);--th:#e8452c}input:disabled{cursor:not-allowed;--th:light-dark(#7a8ba0,#8b9cba)}
+input[type=range]{-webkit-appearance:none;appearance:none;background:none;width:100%;height:44px;margin:0;cursor:pointer;--tr:light-dark(#c3d0de,#3c5178);--th:#d43a22}input:disabled{cursor:not-allowed;--th:light-dark(#7a8ba0,#8b9cba)}
 input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--tr)}input::-moz-range-track{height:8px;border-radius:4px;background:var(--tr)}
 input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-9px;border-radius:50%;background:var(--th);border:3px solid #fff;box-shadow:0 1px 4px #0006}input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--th);border:3px solid #fff;box-shadow:0 1px 4px #0006}
 .state{display:inline-block;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--line)}.state.ok{background:var(--yel);color:#0f2438}
@@ -127,13 +127,13 @@ input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margi
 /* TenderProof */
 #ten mark{background:var(--yel);color:#0f2438;border-radius:4px;padding:1px 4px}#ten blockquote{margin:0;font-size:18px;line-height:1.5}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two .card{padding:14px 18px}.two span{color:var(--soft);font-size:15px}.two b{display:block;font:700 24px/1.2 Gabarito,sans-serif}
-#verdict{font:700 22px/1.25 Gabarito,sans-serif;padding:16px 20px;border-radius:14px;background:#0f2438;color:#fff}#verdict.no{background:#e8452c}
+#verdict{font:700 22px/1.25 Gabarito,sans-serif;padding:16px 20px;border-radius:14px;background:#0f2438;color:#fff}#verdict.no{background:#fff;color:#b22a14}
 
 /* lower bands */
 .band{padding:clamp(48px,6vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:auto;display:grid;gap:clamp(24px,3vw,40px)}
 .sites{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.sites a{text-decoration:none;display:grid;gap:12px;align-content:start}.sites img{border-radius:14px;border:1px solid var(--line);transition:transform .25s}.sites a:hover img{transform:translateY(-6px)}.sites span{color:var(--soft);display:block;font-size:16px}
 .sky{background:var(--sky)}
-.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}.figs b{display:block;font:800 clamp(40px,5vw,68px)/1 Gabarito,sans-serif;letter-spacing:-.02em}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.figs b{display:block;font:800 clamp(40px,5vw,68px)/1 Gabarito,sans-serif;letter-spacing:-.02em}
 .tower{display:grid;border-radius:16px;overflow:hidden}
 .tower li{display:grid;grid-template-columns:minmax(150px,1fr) 4fr;gap:4px 24px;padding:17px 24px;color:#0f2438;align-items:baseline;border-bottom:7px solid #fff;background:var(--c)}.tower li:nth-child(n+5){color:#fff}.tower li:nth-child(n+6){border:0}
 .tower h3{font-size:22px}
@@ -142,7 +142,7 @@ footer{background:var(--earth);color:#fff;position:relative;overflow:clip;--ink:
 footer .in{position:relative;z-index:1}footer .mail{font:800 clamp(25px,4.6vw,60px)/1.1 Gabarito,sans-serif;text-decoration-thickness:3px;text-underline-offset:.16em;overflow-wrap:anywhere;letter-spacing:-.015em}
 footer svg{position:absolute;right:4vw;top:0;height:100%;width:auto;opacity:.95}
 footer small{color:#b9c6d8;font-size:15px}
-@media(max-width:760px){.sites{grid-template-columns:1fr}.figs{grid-template-columns:1fr 1fr}.tower li,.time li{grid-template-columns:1fr}footer svg{height:140px;top:14px;right:0}nav b{display:none}nav .links{flex:1;justify-content:space-between;gap:10px;font-size:clamp(13px,3.9vw,17px)}.two b{font-size:20px}}
+@media(max-width:760px){.sites{grid-template-columns:1fr}.figs{grid-template-columns:1fr 1fr}.figs div:first-child{grid-column:1/-1}.tower li,.time li{grid-template-columns:1fr}footer svg{height:140px;top:14px;right:0}nav b{display:none}nav .links{flex:1;justify-content:space-between;gap:10px;font-size:clamp(13px,3.9vw,17px)}.two b{font-size:20px}}
 @media(max-width:359px){footer svg{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -197,11 +197,11 @@ footer small{color:#b9c6d8;font-size:15px}
 
 <!-- interfaces -->
 <text class="floor" x="882" y="430">Interfaces</text>
-<g><rect x="1170" y="402" width="116" height="62" rx="5" fill="#0f2438"/><g fill="#5cc0f1"><rect class="bar" x="1184" y="416" width="16" height="40"/><rect class="bar" style="animation-delay:-1s" x="1207" y="416" width="16" height="40" fill="#ffc531"/><rect class="bar" style="animation-delay:-1.9s" x="1230" y="416" width="16" height="40" fill="#e8452c"/><rect class="bar" style="animation-delay:-.5s" x="1253" y="416" width="16" height="40"/></g>
-<path d="M1030 452h104v6h-8v18h-6v-18h-76v18h-6v-18h-8Z" fill="#8a5a3c"/><path d="M1088 430h34l6 22h-36Z" fill="#44586b"/><circle cx="1060" cy="421" r="10" fill="#9a5f41"/><path d="M1049 420a11 11 0 0 1 22-3q-10 3-12-3-3 6-10 6" fill="#0f2438"/><path d="M1046 476q-2-40 14-44 14 2 15 20h16v7h-24v17Z" fill="#e8452c"/></g>
+<g><rect x="1170" y="402" width="116" height="62" rx="5" fill="#0f2438"/><g fill="#5cc0f1"><rect class="bar" x="1184" y="416" width="16" height="40"/><rect class="bar" style="animation-delay:-1s" x="1207" y="416" width="16" height="40" fill="#ffc531"/><rect class="bar" style="animation-delay:-1.9s" x="1230" y="416" width="16" height="40" fill="#d43a22"/><rect class="bar" style="animation-delay:-.5s" x="1253" y="416" width="16" height="40"/></g>
+<path d="M1030 452h104v6h-8v18h-6v-18h-76v18h-6v-18h-8Z" fill="#8a5a3c"/><path d="M1088 430h34l6 22h-36Z" fill="#44586b"/><circle cx="1060" cy="421" r="10" fill="#9a5f41"/><path d="M1049 420a11 11 0 0 1 22-3q-10 3-12-3-3 6-10 6" fill="#0f2438"/><path d="M1046 476q-2-40 14-44 14 2 15 20h16v7h-24v17Z" fill="#d43a22"/></g>
 <!-- APIs -->
 <text class="floor" x="882" y="522">APIs</text>
-<g fill="none" stroke-width="5" stroke-linecap="round"><path class="wire" stroke="#e8452c" d="M1010 514C1050 575 1090 575 1130 514"/><path class="wire" stroke="#1b4fb8" d="M1060 514C1100 560 1180 560 1220 514" style="animation-duration:2s"/><path class="wire" stroke="#0f2438" d="M1180 514C1210 550 1240 550 1270 514" style="animation-duration:1.1s"/></g>
+<g fill="none" stroke-width="5" stroke-linecap="round"><path class="wire" stroke="#d43a22" d="M1010 514C1050 575 1090 575 1130 514"/><path class="wire" stroke="#1b4fb8" d="M1060 514C1100 560 1180 560 1220 514" style="animation-duration:2s"/><path class="wire" stroke="#0f2438" d="M1180 514C1210 550 1240 550 1270 514" style="animation-duration:1.1s"/></g>
 <g fill="#fff" stroke="#0f2438" stroke-width="3"><circle cx="1010" cy="512" r="9"/><circle cx="1060" cy="512" r="9"/><circle cx="1130" cy="512" r="9"/><circle cx="1180" cy="512" r="9"/><circle cx="1220" cy="512" r="9"/><circle cx="1270" cy="512" r="9"/></g>
 <!-- jobs -->
 <text class="floor" x="882" y="612">Background jobs</text>
@@ -210,7 +210,7 @@ footer small{color:#b9c6d8;font-size:15px}
 <path d="M1160 588h56v56h-12v-34h-32v34h-12Z" fill="#1b4fb8"/><circle class="blink" cx="1188" cy="599" r="5" fill="#ffc531"/></g>
 <!-- login -->
 <text class="floor" x="882" y="704">Login</text>
-<g><path d="M1172 752v-30h14v30Z" fill="#0f2438"/><path class="gate" d="M1180 724h88v8h-88Z" fill="#e8452c"/><path d="M1262 752v-22h10v22Z" fill="#0f2438"/>
+<g><path d="M1172 752v-30h14v30Z" fill="#0f2438"/><path class="gate" d="M1180 724h88v8h-88Z" fill="#d43a22"/><path d="M1262 752v-22h10v22Z" fill="#0f2438"/>
 <path d="M1034 752v-32h64v32Z" fill="#8a5a3c"/><path d="M1030 716h72v6h-72Z" fill="#6c432b"/><circle cx="1064" cy="692" r="10" fill="#7d4b33"/><path d="M1052 689q1-12 12-12t12 12Z" fill="#1b4fb8"/><path d="M1048 716q2-14 16-14t16 14Z" fill="#1b4fb8"/>
 <circle cx="1146" cy="700" r="9" fill="#b87a55"/><path d="M1136 699a10 10 0 0 1 20-2q-8 2-11-3-3 5-9 5" fill="#0f2438"/><path d="M1136 752v-34q0-8 10-8t10 8v34h-7v-20h-6v20Z" fill="#ffc531"/></g>
 <!-- databases -->
@@ -218,19 +218,19 @@ footer small{color:#b9c6d8;font-size:15px}
 <g id="db"><path d="M1040 794v58q0 12 32 12t32-12v-58Z" fill="#5cc0f1"/><path d="M1072 864q32 0 32-12v-58h-32Z" fill="#3aa0d3"/><ellipse cx="1072" cy="794" rx="32" ry="11" fill="#b6e2f8"/><path d="M1040 814q0 12 32 12t32-12M1040 834q0 12 32 12t32-12" fill="none" stroke="#0f2438" stroke-width="3"/></g><use href="#db" x="84"/><use href="#db" x="168"/>
 <circle class="blink" cx="1090" cy="810" r="4" fill="#ffc531"/><circle class="blink" style="animation-delay:-.7s" cx="1174" cy="830" r="4" fill="#ffc531"/><circle class="blink" style="animation-delay:-1.2s" cx="1258" cy="810" r="4" fill="#ffc531"/>
 <!-- lift with a request -->
-<g class="lift"><rect x="1313" y="400" width="52" height="70" rx="4" fill="#ffc531"/><rect x="1319" y="407" width="40" height="56" fill="#fff"/><path d="M1323 424h32v22h-32Z" fill="#e8452c"/><path d="m1323 424 16 13 16-13" fill="none" stroke="#fff" stroke-width="3"/></g>
+<g class="lift"><rect x="1313" y="400" width="52" height="70" rx="4" fill="#ffc531"/><rect x="1319" y="407" width="40" height="56" fill="#fff"/><path d="M1323 424h32v22h-32Z" fill="#d43a22"/><path d="m1323 424 16 13 16-13" fill="none" stroke="#fff" stroke-width="3"/></g>
 
 <!-- roof -->
 <path d="M842 376h546v16H842Z" fill="#fff"/><path d="M842 388h546v4H842Z" fill="#c9d6df"/>
-<path d="M1302 376v-40h74v40Z" fill="#fff"/><path d="M1296 330h86v8h-86Z" fill="#e8452c"/><path d="M1322 376v-28h22v28Z" fill="#1b4fb8"/>
+<path d="M1302 376v-40h74v40Z" fill="#fff"/><path d="M1296 330h86v8h-86Z" fill="#d43a22"/><path d="M1322 376v-28h22v28Z" fill="#1b4fb8"/>
 <path d="M1222 376v-46q0-10 30-10t30 10v46Z" fill="#1b2c3c"/><path d="M1252 320q30 0 30 10v46h-30Z" fill="#0c1824"/><path d="M1222 340h60M1222 352h60M1222 364h60" stroke="#40566b" stroke-width="2"/><path d="M1242 320v-7h20v7Z" fill="#1b2c3c"/>
-<g><path d="M884 376v-16h26v16Z" fill="#e8452c"/><path d="M897 360q-22-8-20-28 16 4 20 20 2-22 18-28 4 24-18 36" fill="var(--leaf)"/><path d="M928 376v-12h20v12Z" fill="#1b4fb8"/><path d="M938 364q-14-8-10-22 10 4 10 16 4-12 12-14 2 14-12 20" fill="var(--leaf2)"/></g>
+<g><path d="M884 376v-16h26v16Z" fill="#d43a22"/><path d="M897 360q-22-8-20-28 16 4 20 20 2-22 18-28 4 24-18 36" fill="var(--leaf)"/><path d="M928 376v-12h20v12Z" fill="#1b4fb8"/><path d="M938 364q-14-8-10-22 10 4 10 16 4-12 12-14 2 14-12 20" fill="var(--leaf2)"/></g>
 <path d="M980 376v-78M966 308h28M970 318h20M973 328h14" stroke="#44586b" stroke-width="3" fill="none"/>
 <g><path d="M1141 376v-28h8v28Zm13 0v-28h8v28Z" fill="#0f2438"/><path d="M1138 352q-2-34 14-34t14 34Z" fill="#fff"/><path d="M1152 318q16 0 14 34h-14Z" fill="#d3dee6"/><path d="m1144 326-26-8" stroke="#9a5f41" stroke-width="7" stroke-linecap="round"/><circle cx="1152" cy="305" r="12" fill="#9a5f41"/><path d="M1139 304a13 13 0 0 1 26-3q-11 4-15-3-3 6-11 6" fill="#0f2438"/></g>
 
 <!-- kites -->
 <g class="wind">
-<a class="kite" href="#questedge"><g class="sway"><path class="str" d="M745 215Q960 330 1118 318"/><g transform="translate(745 215)" style="color:#e8452c"><g class="k"><use href="#kite"/><circle r="11" fill="#fff" cy="-4"/></g></g><rect class="tag" x="668" y="298" width="154" height="38" rx="10"/><text x="745" y="326">QuestEdge</text></g></a>
+<a class="kite" href="#questedge"><g class="sway"><path class="str" d="M745 215Q960 330 1118 318"/><g transform="translate(745 215)" style="color:#d43a22"><g class="k"><use href="#kite"/><circle r="11" fill="#fff" cy="-4"/></g></g><rect class="tag" x="668" y="298" width="154" height="38" rx="10"/><text x="745" y="326">QuestEdge</text></g></a>
 <a class="kite" href="#pulse"><g class="sway" style="animation-duration:5.6s;animation-delay:-2s"><path class="str" d="M885 110Q960 270 1118 318"/><g transform="translate(885 110)" style="color:#ffc531"><g class="k"><use href="#kite"/><path d="M-20 10v-14h8v14Zm14 0v-26h8v26Zm14 0v-19h8v19Z" fill="#0f2438"/></g></g><rect class="tag" x="837" y="193" width="96" height="38" rx="10"/><text x="885" y="221">Pulse</text></g></a>
 <a class="kite" href="#buildmetric"><g class="sway" style="animation-duration:6.4s;animation-delay:-4s"><path class="str" d="M1050 165Q1070 270 1118 318"/><g transform="translate(1050 165)" style="color:#1b4fb8"><g class="k"><use href="#kite"/><path d="M-17-10h34v22h-34Zm14 0v22" fill="none" stroke="#fff" stroke-width="3"/></g></g><rect class="tag" x="966" y="248" width="168" height="38" rx="10"/><text x="1050" y="276">BuildMetric</text></g></a>
 <a class="kite" href="#gccquest"><g class="sway" style="animation-duration:7.6s;animation-delay:-1s"><path class="str" d="M1200 80Q1184 250 1118 318"/><g transform="translate(1200 80)" style="color:#fff"><g class="k"><use href="#kite"/><path d="M-16-8h32M-16 1h32M-16 10h20" stroke="#0f2438" stroke-width="4"/></g></g><rect class="tag" x="1125" y="163" width="150" height="38" rx="10"/><text x="1200" y="191">GCC Quest</text></g></a>
@@ -253,7 +253,7 @@ footer small{color:#b9c6d8;font-size:15px}
     <a class="shot" href="https://www.questedge.in" target="_blank" rel="noopener" aria-label="Open questedge.in"><img src="img/questedge.jpg" alt="QuestEdge home page" width="1000" height="625" loading="lazy"></a>
     <div class="row"><a class="btn full" href="https://www.questedge.in" target="_blank" rel="noopener">Open questedge.in</a><a class="btn" href="https://github.com/ayushprakash1010-jpg/questedge" target="_blank" rel="noopener">Code</a></div>
   </div>
-  <div class="play" style="--f:#e8452c;--t:#fff">
+  <div class="play" style="--f:#d43a22;--t:#fff">
     <h3>What the company sees</h3>
     <p class="hint">You are the candidate. Nobody learns your name until you say yes.</p>
     <div class="card" id="cv">
@@ -325,7 +325,7 @@ footer small{color:#b9c6d8;font-size:15px}
     <a class="shot" href="https://gcc-quest-web.vercel.app" target="_blank" rel="noopener" aria-label="Open GCC Quest"><img src="img/gcc.jpg" alt="GCC Quest home page" width="1000" height="625" loading="lazy"></a>
     <div class="row"><a class="btn full" href="https://gcc-quest-web.vercel.app" target="_blank" rel="noopener">Open the live site</a><a class="btn" href="https://github.com/ayushprakash1010-jpg/gcc-quest" target="_blank" rel="noopener">Code</a></div>
   </div>
-  <div class="play" style="--f:#0f2438;--t:#fff">
+  <div class="play" style="--f:light-dark(#0f2438,#2f5080);--t:#fff">
     <h3>From news to draft</h3>
     <p class="hint">You are the editor. Nothing is posted until you approve it.</p>
     <ul id="news"></ul>
@@ -346,7 +346,7 @@ footer small{color:#b9c6d8;font-size:15px}
     <p class="tech">Python, Next.js, TypeScript, PostgreSQL, Tesseract OCR</p>
     <p class="tech">This one is a private preview, so there is no public link.</p>
   </div>
-  <div class="play" style="--f:#5cc0f1">
+  <div class="play" style="--f:#0f6f8f;--t:#fff">
     <h3>Two readers, one answer</h3>
     <div class="row" id="tabs"></div>
     <div class="card" id="ten"><blockquote></blockquote></div>
@@ -381,7 +381,6 @@ footer small{color:#b9c6d8;font-size:15px}
     <div><b>5,000+</b>automated tests behind the projects</div>
     <div><b>2,260</b>GitHub contributions in 2026</div>
     <div><b>300+</b>LeetCode problems solved</div>
-    <div><b>7.95</b>CGPA out of 10</div>
   </div>
 </div></section>
 
@@ -395,7 +394,7 @@ footer small{color:#b9c6d8;font-size:15px}
 </div></section>
 
 <footer class="band" id="contact">
-  <svg viewBox="0 0 420 420" aria-hidden="true"><path d="M250 170Q300 320 420 430" fill="none" stroke="#fff" stroke-width="2" opacity=".6"/><g transform="translate(250 170) rotate(-14) scale(2.3)" style="color:#e8452c"><use href="#kite"/><circle r="11" fill="#fff" cy="-4"/></g></svg>
+  <svg viewBox="0 0 420 420" aria-hidden="true"><path d="M250 170Q300 320 420 430" fill="none" stroke="#fff" stroke-width="2" opacity=".6"/><g transform="translate(250 170) rotate(-14) scale(2.3)" style="color:#d43a22"><use href="#kite"/><circle r="11" fill="#fff" cy="-4"/></g></svg>
   <div class="in">
     <h2>Have something to build?</h2>
     <p>I’m looking for a full-time software engineering role. Email is the quickest way to reach me.</p>
