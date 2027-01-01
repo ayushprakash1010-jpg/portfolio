@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <title>Ayush Prakash</title>
 <meta name="description" content="Ayush Prakash, full-stack software engineer in New Delhi. Live web products with small working demos you can try.">
+<link rel="canonical" href="https://ayushprakash1010-jpg.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ayushprakash1010-jpg.github.io/portfolio/">
+<meta property="og:title" content="Ayush Prakash, full-stack software engineer">
+<meta property="og:description" content="Live web products with small working demos you can try.">
+<meta property="og:image" content="https://ayushprakash1010-jpg.github.io/portfolio/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Five kites, one for each project, flying from the roof of a building cut open to show its floors">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#5cc0f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12245c" media="(prefers-color-scheme: dark)">
@@ -13,8 +23,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;600;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--red:#d43a22;--yel:#ffc531;--blue:#1b4fb8;--deep:#0f2438;
-  --sky:#5cc0f1;--far:#8cd4f7;--near:#74caf4;--cloud:#fff;--star:transparent;--moon:#fff6d2;--ink:#0f2438;--soft:#44586b;--bg:#fff;--card:#fff;--line:#d3dee6;--earth:#0f2438;--leaf:#2fa56b;--leaf2:#23895a;--track:#c3d0de;--off:#7a8ba0;--warn:#b22a14;--road:#f4f8fa;--news:#0f2438}
-@media(prefers-color-scheme:dark){:root{--sky:#12245c;--far:#1c347c;--near:#172c6b;--cloud:#2a4592;--star:#dfe9ff;--moon:#f4f1de;--ink:#f1f5ff;--soft:#b9c6e6;--bg:#0b1636;--card:#101f4b;--line:#2c3f78;--earth:#060c20;--leaf:#1e7a52;--leaf2:#176143;--track:#3c5178;--off:#8b9cba;--warn:#ff9d8a;--road:#33477f;--news:#2f5080}}
+  --sky:#5cc0f1;--far:#8cd4f7;--near:#74caf4;--cloud:#fff;--star:transparent;--moon:#fff6d2;--ink:#0f2438;--soft:#44586b;--bg:#fff;--card:#fff;--line:#d3dee6;--earth:#0f2438;--leaf:#2fa56b;--leaf2:#23895a;--track:#c3d0de;--off:#7a8ba0;--warn:#b22a14;--road:#f4f8fa;--news:#0f2438;--slab:#fff}
+@media(prefers-color-scheme:dark){:root{--sky:#12245c;--far:#1c347c;--near:#172c6b;--cloud:#2a4592;--star:#dfe9ff;--moon:#f4f1de;--ink:#f1f5ff;--soft:#b9c6e6;--bg:#0b1636;--card:#101f4b;--line:#2c3f78;--earth:#060c20;--leaf:#1e7a52;--leaf2:#176143;--track:#3c5178;--off:#8b9cba;--warn:#ff9d8a;--road:#33477f;--news:#2f5080;--slab:#12245c}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
@@ -41,7 +51,7 @@ nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
 .hero>svg{position:absolute;right:0;bottom:0;width:100%;height:100%;overflow:visible}
 .hi{position:relative;z-index:1;width:min(42vw,600px);margin-left:max(5vw,16px);padding-top:clamp(28px,7vw,120px);display:grid;gap:20px}
 .hi p{font-size:clamp(18px,1.55vw,22px);line-height:1.45;max-width:31em}
-.hi small{font-size:16px;font-weight:600}
+.hi small{font-size:16px;font-weight:600}.hi .now{font-size:17px;line-height:1.5;padding-left:14px;border-left:4px solid var(--ink)}.now b{display:block;font-weight:700}@media(min-width:1001px) and (max-width:1220px){.hi small{display:none}}
 @media(max-width:1000px){
   .hero{height:auto}
   .hi{width:auto;margin:0;padding:36px max(5vw,16px) 8px;max-width:640px}
@@ -73,7 +83,7 @@ nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
 .say>p:first-of-type{font-size:20px;line-height:1.4;max-width:30em}
 .say li{padding:9px 0;border-top:1px solid var(--line);max-width:38em}.say li:last-child{border-bottom:1px solid var(--line)}
 .tech{color:var(--soft);font-size:15.5px}
-.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);width:min(100%,300px);transition:transform .25s}@media(hover:hover){.shot:hover{transform:translateY(-4px) rotate(-.6deg)}}
+.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);width:min(100%,460px);transition:transform .25s}@media(hover:hover){.shot:hover{transform:translateY(-4px) rotate(-.6deg)}}
 .play{background:var(--f);color:var(--t,#0f2438);--ring:var(--t,#0f2438);padding:clamp(32px,4.5vw,72px) max(4.5vw,16px);display:grid;align-content:center;gap:16px}
 .play>*{width:100%;max-width:560px;margin-inline:auto}
 .play h3{font-size:24px}.play .hint{font-size:16px}
@@ -109,6 +119,7 @@ input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margi
 #plan polygon.on{fill:var(--yel)}#plan text{font:600 .36px Figtree,sans-serif;fill:#fff;text-anchor:middle;pointer-events:none}#plan text.on{fill:#0f2438}
 #sheet{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}#sheet th{text-align:left;font-weight:600;color:var(--soft);font-size:15px}
 #sheet td,#sheet th{padding:7px 8px;border-bottom:1px solid var(--line)}#sheet .n{text-align:right}#sheet tbody tr{cursor:pointer}#sheet tr.on td{background:var(--yel);color:#0f2438}
+#sheet .room{min-height:0;padding:0;border:0;border-radius:4px;background:none;color:inherit;font:inherit;transform:none}#sheet .room:focus-visible{outline-color:#0f2438;outline-offset:2px}
 #sheet tr.flag td{color:var(--warn);font-weight:600;cursor:default}
 .play button[aria-pressed=true]{background:var(--t,#0f2438)!important;color:var(--f)!important}
 
@@ -129,9 +140,9 @@ input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margi
 .band{padding:clamp(48px,6vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:auto;display:grid;gap:clamp(24px,3vw,40px)}
 .sites{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.sites a{text-decoration:none;display:grid;gap:12px;align-content:start}.sites img{border-radius:14px;border:1px solid var(--line);transition:transform .25s}@media(hover:hover){.sites a:hover img{transform:translateY(-6px)}}.sites span{color:var(--soft);display:block;font-size:16px}
 .sky{background:var(--sky)}
-.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.figs b{display:block;font:800 clamp(40px,5vw,68px)/1 Gabarito,sans-serif;letter-spacing:-.02em}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.figs b{display:block;font:800 clamp(40px,5vw,68px)/1 Gabarito,sans-serif;letter-spacing:-.02em}.figs a{text-underline-offset:.2em;display:inline-block;padding:5px 0}
 .tower{display:grid;border-radius:16px;overflow:hidden}
-.tower li{display:grid;grid-template-columns:minmax(150px,1fr) 4fr;gap:4px 24px;padding:17px 24px;color:#0f2438;align-items:baseline;border-bottom:7px solid #fff;background:var(--c)}.tower li:nth-child(n+5){color:#fff}.tower li:nth-child(n+6){border:0}
+.tower li{display:grid;grid-template-columns:minmax(150px,1fr) 4fr;gap:4px 24px;padding:17px 24px;color:#0f2438;align-items:baseline;border-bottom:7px solid var(--slab);background:var(--c)}.tower li:nth-child(n+5){color:#fff}.tower li:nth-child(6){border-bottom:1px solid rgb(255 255 255/.25)}.tower li:nth-child(7){border:0}
 .tower h3{font-size:22px}
 .time li{display:grid;grid-template-columns:minmax(150px,1fr) 4fr;gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}.time li>span{color:var(--soft)}
 footer{background:var(--earth);color:#fff;position:relative;overflow:clip;--ink:#fff;--bg:#0f2438}
@@ -151,6 +162,7 @@ footer small{color:#b9c6d8;font-size:15px}
 <div class="hi">
   <h1>Ayush Prakash</h1>
   <p>Full-stack software engineer in New Delhi. I turn ideas into live web products, and I work on every floor: the screens people use, the APIs, the jobs running behind them, and the data underneath.</p>
+  <p class="now"><b>Looking for a full-time software engineering role.</b> B.Tech in computer science, VIT, 2026. TypeScript, React, Next.js, NestJS, PostgreSQL.</p>
   <div class="row"><a class="btn full" href="#work">Try the projects</a><a class="btn" href="#contact">Get in touch</a></div>
   <small>Every kite is a project. Pick one.</small>
 </div>
@@ -163,7 +175,7 @@ footer small{color:#b9c6d8;font-size:15px}
 </defs>
 <g fill="var(--star)"><circle cx="90" cy="60" r="2.5"/><circle cx="260" cy="30" r="2"/><circle cx="470" cy="70" r="2.5"/><circle cx="640" cy="40" r="2"/><circle cx="690" cy="330" r="2.5"/><circle cx="800" cy="40" r="2"/><circle cx="970" cy="30" r="2.5"/><circle cx="1120" cy="60" r="2"/><circle cx="1320" cy="50" r="2.5"/><circle cx="1410" cy="330" r="2"/><circle cx="1250" cy="300" r="2"/><circle cx="960" cy="340" r="2"/></g>
 <circle cx="742" cy="92" r="44" fill="var(--moon)"/>
-<g class="drift"><use href="#cloud" x="640" y="420"/><use href="#cloud" transform="translate(1210 345) scale(.7)"/><use href="#cloud" transform="translate(120 560) scale(.8)"/></g>
+<g class="drift"><use href="#cloud" x="640" y="420"/><use href="#cloud" transform="translate(1210 345) scale(.7)"/><use href="#cloud" transform="translate(200 78) scale(.62)"/></g>
 
 <!-- far: Delhi skyline -->
 <g fill="var(--far)">
@@ -298,6 +310,8 @@ footer small{color:#b9c6d8;font-size:15px}
       <li>Validated on 11 public drawings in metric and imperial units. A missing size is flagged, never guessed.</li>
     </ul>
     <p class="tech">Python, FastAPI, PyMuPDF, ezdxf, Shapely</p>
+    <a class="shot" href="https://github.com/ayushprakash1010-jpg/BuildMetric" target="_blank" rel="noopener" aria-label="Open the BuildMetric code"><img src="img/buildmetric.jpg" alt="BuildMetric with a floor plan open. One bedroom is selected, and its measurement lines are listed beside the drawing" width="1000" height="625" loading="lazy"></a>
+    <p class="tech">The drawing view, with the sample project.</p>
     <div class="row"><a class="btn full" href="https://github.com/ayushprakash1010-jpg/BuildMetric" target="_blank" rel="noopener">See the code</a></div>
   </div>
   <div class="play" style="--f:#1b4fb8;--t:#fff">
@@ -319,7 +333,8 @@ footer small{color:#b9c6d8;font-size:15px}
       <li>The same engine runs two more live products: <a href="https://india-biz-intel.vercel.app" target="_blank" rel="noopener">India BizIntel</a>, and <a href="https://ignova-bot.vercel.app" target="_blank" rel="noopener">Ignova Bot</a>, which checks every number against its source.</li>
     </ul>
     <p class="tech">TypeScript, NestJS, Next.js, BullMQ, Redis, PostgreSQL, Qdrant, Gemini</p>
-    <a class="shot" href="https://gcc-quest-web.vercel.app" target="_blank" rel="noopener" aria-label="Open GCC Quest"><img src="img/gcc.jpg" alt="GCC Quest home page" width="1000" height="625" loading="lazy"></a>
+    <a class="shot" href="https://gcc-quest-web.vercel.app" target="_blank" rel="noopener" aria-label="Open GCC Quest"><img src="img/gcc.jpg" alt="GCC Quest review queue, where a person approves or rejects each drafted post" width="1000" height="625" loading="lazy"></a>
+    <p class="tech">The review queue, with sample drafts.</p>
     <div class="row"><a class="btn full" href="https://gcc-quest-web.vercel.app" target="_blank" rel="noopener">Open the live site</a><a class="btn" href="https://github.com/ayushprakash1010-jpg/gcc-quest" target="_blank" rel="noopener">Code</a></div>
   </div>
   <div class="play" style="--f:var(--news);--t:#fff">
@@ -376,8 +391,8 @@ footer small{color:#b9c6d8;font-size:15px}
   </ul>
   <div class="figs">
     <div><b>5,000+</b>automated tests behind the projects</div>
-    <div><b>2,400+</b>GitHub contributions in 2026</div>
-    <div><b>300+</b>LeetCode problems solved</div>
+    <div><b>2,260</b><a href="https://github.com/ayushprakash1010-jpg?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31" target="_blank" rel="noopener">GitHub contributions in 2026</a></div>
+    <div><b>300+</b><a href="https://leetcode.com/u/ayush_prksh/" target="_blank" rel="noopener">LeetCode problems solved</a></div>
   </div>
 </div></section>
 
@@ -422,7 +437,9 @@ $('yes').onclick=()=>{consent(true);$('reset').focus({preventScroll:true})};$('r
 const opts=['Mountains','Beach','Old city walk','Somewhere with Wi-Fi'],got=[14,9,11,6],shown=[...got];let total=40,wait=0,sent=12,timer;
 const rows=opts.map((o,i)=>{const b=el('button');b.type='button';const bar=el('i'),n=el('span');b.append(bar,el('span',o),n);b.onclick=()=>{rows.forEach(r=>r.b.classList.toggle('mine',r.b===b));vote(i)};$('poll').append(b);return{b,bar,n}});
 const count=()=>{$('v1').textContent=total;$('v2').textContent=wait;$('v3').textContent=sent};
-const paint=()=>{const s=shown.reduce((a,b)=>a+b,0);rows.forEach((r,i)=>{const p=Math.round(shown[i]/s*100);r.bar.style.width=p+'%';r.n.textContent=p+'%'});count()};
+// round down, then give the points left over to the largest remainders, so the total is always 100
+const shares=()=>{const s=shown.reduce((a,b)=>a+b,0),raw=shown.map(x=>x/s*100),p=raw.map(Math.floor),left=100-p.reduce((a,b)=>a+b,0);raw.map((x,i)=>[x-p[i],i]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(([,i])=>p[i]++);return p};
+const paint=()=>{shares().forEach((p,i)=>{rows[i].bar.style.width=p+'%';rows[i].n.textContent=p+'%'});count()};
 function vote(i){got[i]++;total++;wait++;count();clearTimeout(timer);timer=setTimeout(()=>{got.forEach((g,k)=>shown[k]=g);wait=0;sent++;paint()},250)}
 $('burst').onclick=()=>{$('burst').disabled=true;let n=0;const lean=Math.floor(Math.random()*4),t=setInterval(()=>{vote(Math.random()<.45?lean:Math.floor(Math.random()*4));if(++n===40){clearInterval(t);$('burst').disabled=false}},22)};
 paint();
@@ -431,8 +448,8 @@ paint();
 const rooms=[['Living',[[0,0],[5.2,0],[5.2,2.6],[4,2.6],[4,4],[0,4]]],['Kitchen',[[5.2,0],[9,0],[9,2.6],[5.2,2.6]]],['Bath',[[4,2.6],[6.4,2.6],[6.4,4],[4,4]]],['Study',[[6.4,2.6],[9,2.6],[9,6.4],[6.4,6.4]]],['Bedroom',[[0,4],[6.4,4],[6.4,6.4],[0,6.4]]]];
 const area=p=>Math.abs(p.reduce((s,[x,y],i)=>{const[a,b]=p[(i+1)%p.length];return s+x*b-a*y},0))/2,around=p=>p.reduce((s,[x,y],i)=>{const[a,b]=p[(i+1)%p.length];return s+Math.hypot(a-x,b-y)},0);
 const spot=[[2.3,2],[7.1,1.4],[5.2,3.42],[7.7,4.6],[3.2,5.3]],NS='http://www.w3.org/2000/svg',body=document.querySelector('#sheet tbody'),parts=[];
-const light=i=>parts.forEach((p,k)=>p.forEach(e=>e.classList.toggle('on',k===i)));
-rooms.forEach(([name,p],i)=>{const g=document.createElementNS(NS,'polygon');g.setAttribute('points',p.join(' '));const t=document.createElementNS(NS,'text');t.setAttribute('x',spot[i][0]);t.setAttribute('y',spot[i][1]);t.textContent=name;$('plan').append(g,t);const r=el('tr');r.append(el('td',name),el('td','','n'),el('td','','n'));body.append(r);parts.push([g,t,r]);[g,r].forEach(e=>{e.addEventListener('pointerenter',()=>light(i));e.addEventListener('click',()=>light(i))})});
+const light=i=>parts.forEach((p,k)=>{p.forEach(e=>e.classList.toggle('on',k===i));p[2].querySelector('.room').setAttribute('aria-current',k===i)});
+rooms.forEach(([name,p],i)=>{const g=document.createElementNS(NS,'polygon');g.setAttribute('points',p.join(' '));const t=document.createElementNS(NS,'text');t.setAttribute('x',spot[i][0]);t.setAttribute('y',spot[i][1]);t.textContent=name;$('plan').append(g,t);const r=el('tr'),pick=el('button',name,'room'),cell=el('td');pick.type='button';pick.addEventListener('focus',()=>light(i));cell.append(pick);r.append(cell,el('td','','n'),el('td','','n'));body.append(r);parts.push([g,t,r]);[g,r].forEach(e=>{e.addEventListener('pointerenter',()=>light(i));e.addEventListener('click',()=>light(i))})});
 const flag=el('tr',null,'flag'),fc=el('td','Window W2: no width on the drawing, so it is flagged');fc.colSpan=3;flag.append(fc);body.append(flag);
 const unit=ft=>{const k=ft?3.28084:1,u=ft?'ft':'m';rooms.forEach(([,p],i)=>{const c=parts[i][2].cells;c[1].textContent=(area(p)*k*k).toFixed(ft?0:1)+(ft?' sq ft':' sq m');c[2].textContent=(around(p)*k).toFixed(1)+' '+u});$('m').setAttribute('aria-pressed',!ft);$('ft').setAttribute('aria-pressed',ft)};
 $('m').onclick=()=>unit(false);$('ft').onclick=()=>unit(true);unit(false);light(0);
@@ -448,7 +465,7 @@ $('runit').onclick=()=>{const b=$('runit');b.disabled=true;items.forEach(n=>{n.l
 // TenderProof: show a figure only when both readers agree
 const conds=[['Turnover',['The average annual turnover of the bidder in the last three financial years shall not be less than ','Rs 40 lakh','.'],'Rs 40 lakh','Rs 40 lakh'],['Past work',['The bidder shall have completed ','two similar works in the last seven years','.'],'2 works','7 works'],['Deposit',['The bidder shall submit an earnest money deposit of ','Rs 80,000',' before the closing date.'],'Rs 80,000','Rs 80,000']];
 const tabs=conds.map(c=>{const b=el('button',c[0]);b.type='button';b.onclick=()=>read(c);$('tabs').append(b);return b});
-function read(c){tabs.forEach((b,i)=>b.setAttribute('aria-pressed',conds[i]===c));const ok=c[2]===c[3],q=document.querySelector('#ten blockquote');q.replaceChildren(c[1][0],ok?el('mark',c[1][1]):c[1][1],c[1][2]);$('r1').textContent=c[2];$('r2').textContent=c[3];$('verdict').textContent=ok?`Both agree, so it is shown: ${c[2]}`:'They disagree, so no figure is shown';$('verdict').classList.toggle('no',!ok)}
+function read(c){tabs.forEach((b,i)=>b.setAttribute('aria-pressed',conds[i]===c));const ok=c[2]===c[3],q=document.querySelector('#ten blockquote');q.replaceChildren(c[1][0],ok?el('mark',c[1][1]):c[1][1],c[1][2]);$('r1').textContent=c[2];$('r2').textContent=c[3];$('verdict').textContent=ok?`Both agree, so it is shown: ${c[2].replaceAll(' ','\u00a0')}`:'They disagree, so no figure is shown';$('verdict').classList.toggle('no',!ok)}
 read(conds[0]);
 
 $('copy').onclick=async()=>{const b=$('copy');try{await navigator.clipboard.writeText('ayushprakash1010@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email',2000)};
