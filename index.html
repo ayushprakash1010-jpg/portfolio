@@ -12,13 +12,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;600;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;
-  --sky:light-dark(#5cc0f1,#12245c);--far:light-dark(#8cd4f7,#1c347c);--near:light-dark(#74caf4,#172c6b);
-  --cloud:light-dark(#fff,#2a4592);--star:light-dark(transparent,#dfe9ff);--moon:light-dark(#fff6d2,#f4f1de);
-  --ink:light-dark(#0f2438,#f1f5ff);--soft:light-dark(#44586b,#b9c6e6);--bg:light-dark(#fff,#0b1636);
-  --card:light-dark(#fff,#101f4b);--line:light-dark(#d3dee6,#2c3f78);--earth:light-dark(#0f2438,#060c20);
-  --red:#d43a22;--yel:#ffc531;--blue:#1b4fb8;--deep:#0f2438;--leaf:light-dark(#2fa56b,#1e7a52);--leaf2:light-dark(#23895a,#176143)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--red:#d43a22;--yel:#ffc531;--blue:#1b4fb8;--deep:#0f2438;
+  --sky:#5cc0f1;--far:#8cd4f7;--near:#74caf4;--cloud:#fff;--star:transparent;--moon:#fff6d2;--ink:#0f2438;--soft:#44586b;--bg:#fff;--card:#fff;--line:#d3dee6;--earth:#0f2438;--leaf:#2fa56b;--leaf2:#23895a;--track:#c3d0de;--off:#7a8ba0;--warn:#b22a14;--road:#f4f8fa;--news:#0f2438}
+@media(prefers-color-scheme:dark){:root{--sky:#12245c;--far:#1c347c;--near:#172c6b;--cloud:#2a4592;--star:#dfe9ff;--moon:#f4f1de;--ink:#f1f5ff;--soft:#b9c6e6;--bg:#0b1636;--card:#101f4b;--line:#2c3f78;--earth:#060c20;--leaf:#1e7a52;--leaf2:#176143;--track:#3c5178;--off:#8b9cba;--warn:#ff9d8a;--road:#33477f;--news:#2f5080}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
@@ -95,7 +91,7 @@ nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
 .open .veil::after{transform:scaleX(0)}.veil.b::after{transition-delay:.12s}.veil.c::after{transition-delay:.24s}
 #cv .hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .reward{display:grid;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
-input[type=range]{-webkit-appearance:none;appearance:none;background:none;width:100%;height:44px;margin:0;cursor:pointer;--tr:light-dark(#c3d0de,#3c5178);--th:#d43a22}input:disabled{cursor:not-allowed;--th:light-dark(#7a8ba0,#8b9cba)}
+input[type=range]{-webkit-appearance:none;appearance:none;background:none;width:100%;height:44px;margin:0;cursor:pointer;--tr:var(--track);--th:#d43a22}input:disabled{cursor:not-allowed;--th:var(--off)}
 input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--tr)}input::-moz-range-track{height:8px;border-radius:4px;background:var(--tr)}
 input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-9px;border-radius:50%;background:var(--th);border:3px solid #fff;box-shadow:0 1px 4px #0006}input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--th);border:3px solid #fff;box-shadow:0 1px 4px #0006}
 .state{display:inline-block;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--line)}.state.ok{background:var(--yel);color:#0f2438}
@@ -113,7 +109,7 @@ input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margi
 #plan polygon.on{fill:var(--yel)}#plan text{font:600 .36px Figtree,sans-serif;fill:#fff;text-anchor:middle;pointer-events:none}#plan text.on{fill:#0f2438}
 #sheet{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}#sheet th{text-align:left;font-weight:600;color:var(--soft);font-size:15px}
 #sheet td,#sheet th{padding:7px 8px;border-bottom:1px solid var(--line)}#sheet .n{text-align:right}#sheet tbody tr{cursor:pointer}#sheet tr.on td{background:var(--yel);color:#0f2438}
-#sheet tr.flag td{color:light-dark(#b22a14,#ff9d8a);font-weight:600;cursor:default}
+#sheet tr.flag td{color:var(--warn);font-weight:600;cursor:default}
 .play button[aria-pressed=true]{background:var(--t,#0f2438)!important;color:var(--f)!important}
 
 /* GCC Quest */
@@ -121,7 +117,7 @@ input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margi
 #news li{background:var(--card);color:var(--ink);border-radius:12px;padding:11px 14px;display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center;transition:opacity .35s,transform .35s}
 #news li.out{opacity:.62}#news li.wait{transform:translateX(-10px);opacity:.45}
 #news p{line-height:1.35;font-weight:500;font-size:16px}#news em{font-style:normal;font-size:15px;font-weight:600;text-align:right}
-#news .hot em{color:light-dark(#b22a14,#ff9d8a)}#news button{min-height:44px;padding:0 14px;font-size:15px}
+#news .hot em{color:var(--warn)}#news button{min-height:44px;padding:0 14px;font-size:15px}
 #news .yes button{background:var(--yel);color:#0f2438;border-color:var(--yel)}
 
 /* TenderProof */
@@ -182,7 +178,7 @@ footer small{color:#b9c6d8;font-size:15px}
 
 <!-- ground -->
 <rect x="-3000" y="760" width="5000" height="400" fill="var(--earth)"/>
-<rect x="-3000" y="752" width="5000" height="12" fill="light-dark(#f4f8fa,#33477f)"/>
+<rect x="-3000" y="752" width="5000" height="12" style="fill:var(--road)"/>
 <use href="#tree" x="610" y="754"/><use href="#tree" transform="translate(40 754) scale(1.25)"/><use href="#tree" transform="translate(1412 754) scale(.95)"/>
 <g class="auto"><g transform="translate(70 682)">
   <path d="M8 38Q10 6 40 4h50q18 2 24 34Z" fill="#ffc531"/><path d="M90 10q12 4 16 28H88Z" fill="#0f2438"/><path d="M26 14h50v24H22q0-18 4-24" fill="#0f2438" opacity=".8"/>
@@ -326,7 +322,7 @@ footer small{color:#b9c6d8;font-size:15px}
     <a class="shot" href="https://gcc-quest-web.vercel.app" target="_blank" rel="noopener" aria-label="Open GCC Quest"><img src="img/gcc.jpg" alt="GCC Quest home page" width="1000" height="625" loading="lazy"></a>
     <div class="row"><a class="btn full" href="https://gcc-quest-web.vercel.app" target="_blank" rel="noopener">Open the live site</a><a class="btn" href="https://github.com/ayushprakash1010-jpg/gcc-quest" target="_blank" rel="noopener">Code</a></div>
   </div>
-  <div class="play" style="--f:light-dark(#0f2438,#2f5080);--t:#fff">
+  <div class="play" style="--f:var(--news);--t:#fff">
     <h3>From news to draft</h3>
     <p class="hint">You are the editor. Nothing is posted until you approve it.</p>
     <ul id="news"></ul>
